@@ -1,0 +1,147 @@
+Objectively Football PASS ranking
+Season: 2026
+Through: Week 15
+Published: 2026-11-30 05:45 CST
+Teams: 138
+Method: https://objectivelyfootball.com
+Archive: https://rankings.objectivelyfootball.com/
+
+  Rk  Team                   PASS
+   1  Texas                  55.9450
+   2  Miami (FL)             55.9422
+   3  Texas Tech             41.6576
+   4  Utah                   41.4563
+   5  BYU                    41.4125
+   6  Notre Dame             39.2282
+   7  USC                    38.7065
+   8  Georgia                37.7456
+   9  Indiana                36.6325
+  10  Alabama                35.9195
+  11  Wake Forest            33.8043
+  12  Oregon                 30.1369
+  13  Ohio St.               29.5853
+  14  Tennessee              28.4442
+  15  Houston                28.2248
+  16  Iowa                   27.4669
+  17  Mississippi            26.6733
+  18  Auburn                 24.6637
+  19  Kentucky               24.1093
+  20  Boise St.              23.6243
+  21  Oklahoma               22.6321
+  22  Florida                22.0999
+  23  Wisconsin              20.6598
+  24  Arizona                20.5469
+  25  Washington             19.4841
+  26  LSU                    19.3195
+  27  Oklahoma St.           18.5606
+  28  New Mexico             17.9489
+  29  UTSA                   17.8586
+  30  Georgia Southern       17.6813
+  31  Louisiana Tech         17.6645
+  32  Louisville             17.4180
+  33  Clemson                16.9763
+  34  North Carolina         16.8099
+  35  James Madison          15.7948
+  36  Missouri               14.5628
+  37  UCLA                   14.5389
+  38  Northwestern           14.4333
+  39  Nebraska               14.2822
+  40  UNLV                   13.2806
+  41  SMU                    12.9841
+  42  Stanford               12.8907
+  43  Air Force              12.8185
+  44  North Dakota St.       12.6387
+  45  Baylor                 12.5487
+  46  Jacksonville St.       12.1578
+  47  Illinois               11.7507
+  48  Virginia               11.7148
+  49  Iowa St.               11.1110
+  50  Florida Atlantic       11.1085
+  51  Liberty                11.0649
+  52  Buffalo                10.6763
+  53  Duke                   10.5481
+  54  North Texas            10.2220
+  55  Michigan               10.1695
+  56  UCF                    9.8574
+  57  South Carolina         9.1873
+  58  Texas St.              9.0961
+  59  Army                   8.6517
+  60  Arizona St.            8.6467
+  61  Connecticut            8.0556
+  62  Oregon St.             7.7776
+  63  Cincinnati             7.7297
+  64  Minnesota              7.5159
+  65  Florida St.            7.4234
+  66  Navy                   7.4126
+  67  Penn St.               7.4066
+  68  San Diego St.          7.3991
+  69  TCU                    7.3929
+  70  Louisiana              6.5593
+  71  West Virginia          6.4499
+  72  Kennesaw St.           6.2075
+  73  Ohio                   6.0731
+  74  Memphis                5.8900
+  75  Syracuse               5.7611
+  76  Tulane                 5.7113
+  77  Wyoming                5.5806
+  78  Marshall               5.5772
+  79  Tulsa                  5.5766
+  80  Pitt                   5.5682
+  81  Western Michigan       5.5166
+  82  Middle Tennessee       5.5070
+  83  Toledo                 5.4654
+  84  Colorado               5.3737
+  85  Mississippi St.        5.1991
+  86  Central Michigan       5.0317
+  87  Michigan St.           5.0213
+  88  Miami (OH)             5.0185
+  89  Arkansas               5.0041
+  90  Fresno St.             4.9377
+  91  Texas A&M              4.6918
+  92  Kansas                 4.6380
+  93  Boston College         4.4373
+  94  North Carolina St.     4.3517
+  95  East Carolina          4.1508
+  96  South Florida          4.0875
+  97  Utah St.               4.0352
+  98  UAB                    3.9054
+  99  Vanderbilt             3.7379
+ 100  Delaware               3.5807
+ 101  Virginia Tech          3.5118
+ 102  Maryland               3.4805
+ 103  Appalachian St.        3.4242
+ 104  Nevada                 3.3054
+ 105  South Alabama          3.0907
+ 106  Florida International  3.0514
+ 107  Georgia St.            2.9016
+ 108  Coastal Carolina       2.8196
+ 109  San José St.           2.7834
+ 110  Arkansas St.           2.7017
+ 111  California             2.6927
+ 112  Purdue                 2.4938
+ 113  Kansas St.             2.3318
+ 114  Western Kentucky       2.3310
+ 115  Troy                   1.9105
+ 116  Georgia Tech           1.6810
+ 117  Eastern Michigan       1.4351
+ 118  Southern Miss          1.3537
+ 119  Missouri St.           1.3379
+ 120  Rutgers                1.1936
+ 121  Massachusetts          1.1569
+ 122  Old Dominion           1.1379
+ 123  Temple                 1.1328
+ 124  Washington St.         1.0998
+ 125  Hawai'i                0.9230
+ 126  New Mexico St.         0.8840
+ 127  Ball St.               0.7734
+ 128  Colorado St.           0.7678
+ 129  Bowling Green          0.5215
+ 130  Rice                   0.4736
+ 131  Akron                  0.2272
+ 132  Kent St.               0.1736
+ 133  Louisiana Monroe       0.1219
+ 134  Sacramento St.         0.0889
+ 135  Sam Houston            0.0354
+ 136  UTEP                   0.0000
+ 137  Charlotte              0.0000
+ 138  Northern Illinois      0.0000
